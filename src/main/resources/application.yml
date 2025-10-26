@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: simplilearn-spring-estore
+  datasource:
+      url: jdbc:mysql://localhost:3306/ecommerce
+      username: root
+      password: D0u81357r@!n
+  jpa:
+    hibernate:
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    show-sql: true
+    open-in-view: true 
+    properties:
+      hibernate:
+        ddl-auto: validate
+        '[format_sql]': true

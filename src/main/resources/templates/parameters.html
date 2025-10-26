@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Thymleaf Parameters</title>
+</head>
+<body>
+
+
+     <h1>Parameters Example with Thymeleaf</h1>
+     <br>
+     <h3>First Name: <span th:text="${firstName}">First Name</span></h3>
+     <h3>Last Name: <span th:text="${lastName}">Last Name</span></h3>
+     <h3>Full Name: <span th:text="${firstName + ' ' + lastName}">Full Name</span></h3>
+     <h3>Current Time <span th:text="${#dates.format(currentTime, 'yyy-MM-dd HH:mm:ss')}">Current Time</span></h3>
+     
+</body>
+</html>

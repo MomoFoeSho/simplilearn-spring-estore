@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>User Table</title>
+</head>
+<body>
+
+	<h1>HTML Table Thymeleaf Example</h1>
+	<br>
+	<table border="1">
+        <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Email</th>
+            <th>Date of Birth</th>
+        </tr>
+        <tr>
+            <td th:text="${firstName}">First Name</td>
+            <td th:text="${lastName}">Last Name</td>
+            <td th:text="${email}">Email</td>
+            <td th:text="${dob}">Date of Birth</td>
+        </tr>
+	</table>
+	<br>
+	<a th:href="@{/user/form}">Go Back to Form</a>
+</body>
+</html>
